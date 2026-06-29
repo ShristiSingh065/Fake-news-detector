@@ -1,0 +1,9 @@
+venv/ 
+.venv/ 
+__pycache__/ 
+*.pyc 
+results/ 
+bert_model/ 
+*.safetensors 
+*.bin 
+.env
